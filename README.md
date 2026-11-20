@@ -6,8 +6,8 @@ Senior Java Developer with 8+ years of experience designing, developing and main
 
 ## About Me
 
-- Currently a Sr. Java Developer at Lowe's (Charlotte, NC), building scalable backend applications with Java (Spring Boot) and Node.js
-- Previously with Nielsen IQ, Mu Sigma and Netenrich Solutions
+- Currently a Sr. Frontend Developer at HCA Florida Healthcare (Florida), building scalable applications with Java (Spring Boot) and Node.js
+- Previously with Nielsen IQ, Mu Sigma and Rify Hosting
 - Strong expertise in RESTful APIs, event-driven systems with Apache Kafka, and cloud deployments on AWS
 - Hands-on with Generative AI tools (ChatGPT, GitHub Copilot) for code generation, unit test creation, refactoring, debugging and documentation
 - Master's in Information Systems — Murray State University
@@ -24,11 +24,12 @@ Senior Java Developer with 8+ years of experience designing, developing and main
 
 ## Experience
 
-- **Lowe's** — Sr. Java Developer (Aug 2024 – Present)
+- **HCA Florida Healthcare** — Sr. Frontend Developer (Jul 2024 – Present)
 - **Nielsen IQ** — Java Developer (Aug 2023 – May 2024)
 - **Mu Sigma** — Java Developer (Aug 2020 – Dec 2022)
-- **Netenrich Solutions** — Java Developer (2017 – 2020)
+- **Rify Hosting** — Front End/UI Developer (May 2017 – Jul 2020)
 
 ## Get in Touch
 
 - GitHub: https://github.com/prathima-qa
+- LinkedIn: https://www.linkedin.com/in/prathima-r-1a4255325
