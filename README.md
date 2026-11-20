@@ -38,3 +38,4 @@ Frontend Developer with 8+ years of experience designing and building responsive
 
 - Email: myinfo.prathima@gmail.com
 - GitHub: https://github.com/prathima-builds
+- LinkedIn: https://www.linkedin.com/in/prathima-r-1a4255325
